@@ -2,7 +2,11 @@
 
 Given a phone's specifications, can a classifier place it in the right price range? In our original evaluation, logistic regression classified **392 of 400 phones correctly**. RAM and battery capacity were the two strongest predictors by permutation importance.
 
-[Explore the notebook](mobile_price_classification.ipynb) · [View the presentation](presentation.pdf)
+[**Try the live Streamlit app**](https://mobile-price-classification-f2z2ncqicmwbww3mg93azu.streamlit.app/) · [Explore the notebook](mobile_price_classification.ipynb) · [View the presentation](presentation.pdf)
+
+## Try a prediction
+
+Choose **Plus**, then increase RAM from 2,048 to 3,584 MB while keeping the other inputs fixed. Watch how the model shifts its prediction from High to Very high. Expand **More specifications** to change the other 16 inputs. The four categories describe relative prices in this dataset, not real-world prices in a specific currency.
 
 ## Results
 
@@ -33,6 +37,10 @@ The [Mobile Price Classification dataset on Kaggle](https://www.kaggle.com/datas
 5. Refit the selected pipeline on all 2,000 labeled examples and export predictions for the separate unlabeled file.
 
 The predictions describe relative price ranges. The dataset does not provide actual retail prices or labels for the separate 1,000 phones, so those rows cannot establish accuracy.
+
+## Run the Streamlit app
+
+After installing the dependencies below, run `python -m streamlit run app.py`. The app loads the trained coefficients and scaling parameters from `model.json`. No dataset download is needed for predictions.
 
 ## Run locally
 
