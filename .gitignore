@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+kaggle.json
+data/
+*.csv
+.DS_Store
